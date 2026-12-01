@@ -298,7 +298,7 @@ Maturity: 1.0 spec published in March 2026 (v1.0.0, 2026-03-12) and project tran
 ### 🔓 Prompt injection and guardrails (research and practice)
 
 - **Greshake et al. — *Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection* (2023).** Paper — <https://arxiv.org/abs/2302.12173>. Ch. 4.3.
-- **Anthropic — *Reduce prompt injection* — <https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-prompt-injection>.** Ch. 4.3.
+- **Anthropic — *Mitigate jailbreaks and prompt injections* — <https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks>.** Ch. 4.3.
 - **Simon Willison — *Prompt injection* series — <https://simonwillison.net/series/prompt-injection/>.** Ch. 4.3 (vocabulary and cases).
 - **Debenedetti et al. — *Defeating Prompt Injections by Design* (CaMeL; 2025).** Paper — <https://arxiv.org/abs/2503.18813>. Provable security on 77% of AgentDojo tasks vs. 84% without defense; ~2.8× tokens. Ch. 4.3.
 - **Beurer-Kellner et al. — *Design Patterns for Securing LLM Agents against Prompt Injections* (2025).** Paper — <https://arxiv.org/abs/2506.08837>. Six architectural patterns. Ch. 4.3.
